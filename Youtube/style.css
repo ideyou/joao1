@@ -1,0 +1,52 @@
+/*titulos*/
+
+h3{
+    color: red;
+}
+
+/*Formularios*/
+input::placeholder{
+    color:rgb(255, 255, 255)
+}
+
+input{
+    margin-left: -7px;
+    background-color: grey;
+    color: rgb(255, 255, 255);
+}
+
+.fonte button{
+    margin-left: -7px;
+    background-color:grey;
+    color: rgb(255, 255, 255);
+}
+
+.classe{ 
+ background-color: transparent;   
+color: red;
+}
+
+
+
+/*Imagens*/
+
+img{
+    width: 250px; 
+    height: 250px ; 
+     margin-left: -27px;
+     margin-top: -7px;
+
+}
+
+/*Paragrafos*/
+
+.container{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.texto{
+    width: 1000px;
+}
+   

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Linktree</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container text-center">
+        <img src="./profile.avif" alt="Foto" class="avatar">
+        <h1 class="title">João Pedro</h1>
+        <p class="subtitle">futur technicien informatique| Jogos Fav</p>
+        <div class="links">
+            <a href="https://store.playstation.com/pt-br/product/UP0006-PPSA03540_00-BASENAPS5UFC5000"  target="_blank" class="btn btn-secondary">UFC™ 5</a>
+            <a href="https://www.playstation.com/pt-br/games/life-is-strange/"target="_blank" class="btn btn-dark">Life Is Strange</a>
+            <a href="https://www.playstation.com/pt-br/games/blasphemous/"  target="_blank" class="btn btn-dark">Blasphemous</a>
+             <a href="https://www.playstation.com/pt-br/games/ghost-of-tsushima/" target="_blank" class="btn btn-dark">Ghost of Tsushima</a>
+             <a href="https://store.playstation.com/pt-br/product/UP0002-PPSA02443_00-DIABLOPRIMEEVIL0" target="_blank" class="btn btn-dark">Diablo II E III</a>
+             <a href="https://www.playstation.com/pt-br/games/dead-cells/" target="_blank" class="btn btn-dark">Dead Cells</a>
+
+        </div>
+        <button class="btn btn-outline" onclick="toggleTheme()">
+            Alternar Tema
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+    </div>
+
+    <!-- cola aqui -->
+
+    <audio id="musica" loop>
+        <source src="skyrim.mp3" type="audio/mp3">
+    </audio>
+
+    <button id="player">
+        <img id="gifPlayer" src="espada.gif" alt="">
+    </button>
+
+    <style>
+
+    #player{
+
+        position: fixed;
+
+        bottom: 20px;
+        right: 20px;
+
+        width: 70px;
+        height: 70px;
+
+        border: none;
+
+        background: transparent;
+
+        cursor: pointer;
+    }
+
+    #player img{
+
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: contain;
+    }
+
+    </style>
+
+    <script>
+
+    const musica = document.getElementById("musica");
+
+    const player = document.getElementById("player");
+
+    let tocando = false;
+
+    player.addEventListener("click", () => {
+
+        if(!tocando){
+
+            musica.play();
+
+            tocando = true;
+
+        } else {
+
+            musica.pause();
+
+            tocando = false;
+
+        }
+
+    });
+
+    </script>
+
+</body>
+
+</html>
+
+
+<div 

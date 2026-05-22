@@ -1,0 +1,19 @@
+{
+  "id": "Jogos Fav",
+  "name": "Meus jogos favoritos",
+  "short_name": "Jogos Fav",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#c1b5d6",
+  "icons": [
+    {
+      "src": "profile.avif",
+      "sizes": "any",
+      "type": "image/avif"
+    }
+  ],
+  "app_name": "Meus 6 jogos favoritos",
+  "description": "Minha lista de jogos favoritos"
+}
