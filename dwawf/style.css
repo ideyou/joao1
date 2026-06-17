@@ -1,0 +1,69 @@
+*{
+padding: 0%;
+margin: 0%;
+box-sizing: 0;
+
+}
+
+
+
+
+.cabecalho {
+    width: 100%;
+    height: 150px;
+    background-color: black;
+    color: aliceblue;
+}
+
+.link1 {
+color: rgb(0, 0, 0);
+    width: 5%;
+    text-decoration: none;
+    display: flex;
+    height: 20px;
+    margin: 0%;
+    padding:10px 35px
+}
+
+.link10 {
+color: rgb(0, 0, 0);
+    width: 5%;
+    text-decoration: none;
+    display: flex;
+    height: 20px;
+    margin: 0%;
+    padding:10px 30px
+}
+
+.container{
+display: flex;
+
+
+}
+
+
+
+.Um{
+    text-align: right;
+color: white;
+    background-color:red;
+    width: 50%;
+    height: px;
+    padding: 10px;
+}
+
+.dois{
+color: white;
+    background-color:blue;
+    width: 50%;
+    height: 250px;
+    padding: 10px;
+}
+
+.tres{
+text-align: center;
+ color: white;
+    background-color: rgb(10, 153, 10);
+    width: 100%;
+    height: 300px;
+}

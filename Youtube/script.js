@@ -1,9 +1,7 @@
-//Funções
-function saudacao(nome){
-    return "olá," + nome;
-}
-alert (saudacao(" João"));
+alert ("Olá, seja bem-vindo ao meu canal!");
 
-function trocarCor(){
-document.body.style.backgroundColor= "yellow";
+
+
+function toggleTheme() {
+  document.body.classList.toggle("dark-mode");
 }

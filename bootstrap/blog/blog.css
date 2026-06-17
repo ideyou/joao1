@@ -1,0 +1,322 @@
+/* stylelint-disable @stylistic/selector-list-comma-newline-after */
+
+.blog-header-logo {
+  font-family:'Diablo';
+    color: rgb(255, 255, 255);
+  
+font-size: 2.25rem;
+}
+
+.blog-header-logo:hover {
+  text-decoration: non;
+}
+
+@font-face {
+    font-family: 'Diablo';
+    src: url('./diablo.ttf');
+}
+
+body{
+    background: rgb(255, 255, 255);
+background-image: url(bode.jpg);
+    color: rgb(255, 255, 255);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;}
+
+
+h1,H2,H3,H4,H5,H6,p{
+    font-family:'Diablo';
+    color: rgb(255, 255, 255);
+}  
+  
+
+.flex-auto {
+  flex: 0 0 auto;
+}
+
+.h-250 { height: 250px; }
+@media (min-width: 768px) {
+  .h-md-250 { height: 250px; }
+}
+
+/* Pagination */
+.blog-pagination {
+  margin-bottom: 4rem;
+}
+
+/*
+ * Blog posts
+ */
+.blog-post {
+  margin-bottom: 4rem;
+}
+.blog-post-meta {
+  margin-bottom: 1.25rem;
+  color: #727272;
+}
+
+.nav-scroller .nav a{
+
+    font-family:'Diablo' !important;
+
+    color:rgb(255, 255, 255) !important;
+
+    letter-spacing:2px;
+
+}
+
+
+
+.gif-canto{
+
+    position: absolute
+   !important;
+
+    top: 35%;
+
+    left: 500px;
+    opacity: 200%;
+
+    transform: translateY(-50%);
+
+    width: 350px;
+    height: 350px;
+     
+   
+}
+
+.emblemas {
+
+  position: absolute
+   !important;
+
+    bottom: -110%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 150px;
+    height: 150px;
+
+
+}
+
+
+
+
+
+.gif-canto2{
+
+    position: absolute
+   !important;
+
+    top: 35%;
+
+    left: 500px;
+    opacity: 200%;
+
+    transform: translateY(-50%);
+
+    width: 450px;
+    height: 450px;
+     
+   
+}
+
+
+.emblemas2 {
+
+   position: absolute
+   !important;
+
+    bottom: -128%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 150px;
+    height: 150px;
+
+
+
+
+}
+
+
+
+
+
+.gif-canto3{
+
+      position: absolute
+   !important;
+
+    top: 35%;
+
+    left: 500px;
+    opacity: 200%;
+
+    transform: translateY(-50%);
+
+    width: 450px;
+    height: 450px;
+     
+
+   
+}
+
+.emblemas3 {
+
+   position: absolute
+   !important;
+
+    bottom: -900%;
+
+    right: 100px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 150px;
+    height: 150px;
+
+
+
+}
+
+
+.gif-canto4{
+
+      position: absolute
+   !important;
+
+    top: 35%;
+
+    left: 500px;
+    opacity: 200%;
+
+    transform: translateY(-50%);
+
+    width: 450px;
+    height: 450px;
+     
+
+   
+}
+
+.emblemas4 {
+
+  position: absolute
+   !important;
+
+    bottom: -165%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 350px;
+    height: 350px;
+
+
+}
+
+.emblemas5 {
+
+  position: absolute
+   !important;
+
+    bottom: -180%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 350px;
+    height: 350px;
+
+
+}
+
+
+.emblemas6 {
+
+  position: absolute
+   !important;
+
+    bottom: -180%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 350px;
+    height: 350px;
+
+
+}
+
+.emblemas8 {
+
+  position: absolute
+   !important;
+
+    bottom: -135%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 100px;
+    height: 100px;
+
+
+}
+
+
+.emblemas9 {
+
+  position: absolute
+   !important;
+
+    bottom: -180%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 350px;
+    height: 350px;
+
+
+}
+
+
+.emblemas10 {
+
+  position: absolute
+   !important;
+
+    bottom: -180%;
+
+    right: 0px;
+    opacity: 85%;
+
+    transform: translateY(-50%);
+
+    width: 350px;
+    height: 350px;
+
+
+}

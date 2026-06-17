@@ -1,0 +1,12 @@
+{
+  "color": "#000000",
+  "background_color": "#BEB0D4",
+  "icons": [
+    {
+      "src": "profile.avif",
+      "sizes": "any",
+      "type": "image/avif"
+    }
+  ],
+  "name": "João Pedro"
+}
